@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Zest is a fictional pocket-sized drink mix. Explore the interactive product demo.">
+<title>ZEST — Pocket Refresh</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="header">
+<a class="logo" href="#home" aria-label="Zest home">zest<span>✳</span></a>
+<button class="menu" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+<nav><a href="#flavours">Flavours</a><a href="#experience">Experience</a><a href="#inspect">The pack</a><a href="#about">About</a></nav>
+<a class="nav-cta" href="#contact">Get in touch</a>
+</header>
+<main id="home">
+<section class="hero" id="flavours" data-flavour="lime">
+<div class="hero-copy"><span class="eyebrow">POCKET-SIZED DRINK MIX</span><h1>Make it<br><em>zesty.</em></h1><p>Big citrus flavour. A little packet. A brighter break wherever the day takes you.</p><a class="btn dark" href="#experience">Experience the pack <span>↘</span></a>
+<div class="flavour-switch" aria-label="Choose flavour"><button class="swatch active" data-choice="lime" aria-pressed="true"><i></i> Lime splash</button><button class="swatch" data-choice="orange" aria-pressed="false"><i></i> Orange twist</button></div></div>
+<div class="hero-art"><div class="orbit orbit-a"></div><div class="orbit orbit-b"></div><div class="burst">✳</div><div class="hero-pack" data-packet></div><span class="art-caption"><span class="dot"></span> <span data-name>Lime splash</span> / 5 g</span></div>
+<div class="hero-bottom"><span>TEAR. MIX. SIP.</span><span>Scroll to discover ↓</span><span>DESIGN CONCEPT</span></div>
+</section>
+<div class="ticker"><span>FRESH FLAVOUR <b>✳</b> ANYWHERE <b>✳</b> LITTLE PACK, BIG ZEST <b>✳</b> FRESH FLAVOUR <b>✳</b> ANYWHERE <b>✳</b></span></div>
+<section class="experience section" id="experience">
+<div class="section-copy reveal"><span class="eyebrow">THE EXPERIENCE</span><h2>Pop it.<br>Pour it.</h2><p>See how the sachet opens and the drink mix falls into the glass. Press play to watch the whole sequence.</p><div class="controls"><button class="btn lime" id="play">Play opening</button><button class="btn outline" id="reset">Reset</button></div><p class="status" id="reveal-status" aria-live="polite">Ready to open.</p></div>
+<div class="animation-stage" id="animation-stage" data-flavour="lime">
+<div class="stage-grid"></div><div class="demo-packet" data-packet></div><div class="particles" aria-hidden="true"></div><div class="glass"><div class="water"></div><div class="glass-shine"></div></div><div class="platform"></div>
+</div>
+<div class="steps"><div class="step active"><span>01</span><strong>Tear</strong><small>Open the seal</small></div><div class="step"><span>02</span><strong>Pour</strong><small>Add to water</small></div><div class="step"><span>03</span><strong>Mix</strong><small>Swirl and enjoy</small></div></div>
+</section>
+<section class="inspect section" id="inspect">
+<div class="inspect-heading reveal"><span class="eyebrow">GET A CLOSER LOOK</span><h2>Meet the little pack.</h2><p>Drag or use the buttons to turn the packet and discover the label.</p></div>
+<div class="inspect-grid"><div class="viewer" data-flavour="lime"><div class="viewer-stage" tabindex="0" aria-label="Interactive packet. Use left and right arrow keys to rotate."><div class="viewer-rotate"><div class="front" data-packet></div><div class="back"><span>zest✳</span><h3 data-name>Lime splash</h3><p>FICTIONAL DRINK MIX</p><p>Concept label · 5 g</p><div class="barcode"></div></div></div></div><div class="viewer-hint">↔ Drag to rotate</div><div class="viewer-controls"><button id="left" aria-label="Rotate left">↶</button><button id="front">Front view</button><button id="right" aria-label="Rotate right">↷</button><button id="back">Read label</button></div></div>
+<div class="specs reveal"><span class="eyebrow">SELECTED FLAVOUR</span><h3 data-name>Lime splash</h3><p id="flavour-description">A bright lime-inspired blend with a crisp citrus finish.</p><div class="flavour-switch"><button class="swatch active" data-choice="lime" aria-pressed="true"><i></i> Lime splash</button><button class="swatch" data-choice="orange" aria-pressed="false"><i></i> Orange twist</button></div>
+<dl><div><dt>Format</dt><dd>Single-serve sachet</dd></div><div><dt>Net quantity</dt><dd>5 g (concept)</dd></div><div><dt>Category</dt><dd>Drink mix</dd></div></dl>
+<details><summary>How to use</summary><p>This concept demonstrates tearing a sachet, pouring the contents into a glass of water and stirring.</p></details><details><summary>Ingredients & nutrition</summary><p>Placeholder only. This fictional product has no verified formulation or nutritional information.</p></details><details><summary>Storage</summary><p>Packaging concept only. Actual storage instructions would depend on the final product.</p></details></div></div>
+</section>
+<section class="about section" id="about"><div class="about-art" data-flavour="orange"><div class="about-packet" data-packet data-fixed="orange"></div><div class="about-star">✳</div></div><div class="reveal"><span class="eyebrow">ABOUT ZEST</span><h2>A small moment.<br>A fresh start.</h2><p>Zest is a fictional brand created to demonstrate how an interactive product website can turn a simple sachet into an engaging digital experience.</p><p>Explore the two flavours, try the opening animation, and inspect the packaging — all without leaving the page.</p><a class="btn dark" href="#contact">Connect with us</a></div></section>
+<section class="contact section" id="contact"><div class="reveal"><span class="eyebrow">SAY HELLO</span><h2>Let's talk<br>flavour.</h2><p>Interested in the concept? Leave a demo enquiry. Your entry stays in this browser; no message is sent.</p></div><form id="contact-form"><label for="name">Your name</label><input id="name" name="name" required placeholder="Name"><label for="email">Email address</label><input id="email" name="email" type="email" required placeholder="you@example.com"><label for="interest">I'm interested in</label><select id="interest" name="interest"><option>Product information</option><option>Retail partnership</option><option>Website design</option><option>Other</option></select><label for="message">Message</label><textarea id="message" name="message" rows="3" placeholder="Tell us more"></textarea><button type="submit" class="btn lime">Save demo enquiry</button><p id="form-status" aria-live="polite"></p></form></section>
+</main>
+<footer><a href="#home" class="logo">zest<span>✳</span></a><span>Fictional brand · Interactive website concept</span><a href="#home">Back to top ↑</a></footer>
+<script src="script.js"></script>
+</body></html>
